@@ -1,11 +1,5 @@
-<h1 align="center">Hi, I'm Mert! 👋</h1>
-
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&pause=1200&color=9C4DFF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%7C+AI+Enthusiast;Founder+%40+RO+Campus;Creator+of+UrbanMind+AI" alt="Typing SVG" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mert-Sonmez&bg_color=000000&color=9c4dff&line=9c4dff&point=ffffff&area=true&area_color=9c4dff&hide_border=false&border_color=30363d" alt="Mert's Contribution Graph" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:9c4dff&height=180&section=header&text=Hi,%20I'm%20Mert!%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 </div>
 
 ## About me 🤘
