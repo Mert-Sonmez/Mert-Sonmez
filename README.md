@@ -4,9 +4,7 @@
 
 ## About me 🤘
 
-- 💻 **Computer Engineering** undergraduate at **UPT**, focusing on **Full-Stack Web**, **Applied AI**, and **Systems Programming**.
-- 🚀 Building **UrbanMind AI** (FastAPI, Next.js, PostGIS, PyTorch) and **RO Campus** (`rocampus.com`).
-- 🛠️ Recently built **Zero-Touch Reader** (webcam head-tracking Chrome extension) and **Doli** (focus & productivity app).
+- 🎓 **Computer and Information Technology** student at **Universitatea Politehnica Timișoara (UPT)**.
 
 ## Stats 📊
 
