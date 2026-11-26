@@ -1,7 +1,7 @@
+<h1 align="center">Hi, I'm Mert! 👋</h1>
+
 <div align="center">
-  <a href="https://github.com/Mert-Sonmez">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=9C4DFF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Mert+S%C3%B6nmez!+%F0%9F%91%8B;Computer+Engineering+Student+%40+UPT;Full-Stack+%26+AI+Developer" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&pause=1200&color=9C4DFF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%7C+AI+Enthusiast;Founder+%40+RO+Campus;Creator+of+UrbanMind+AI" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -10,9 +10,8 @@
 
 ## About me 🤘
 
-- 🎓 3rd-year **Information Technology (Computer Engineering)** student at **Universitatea Politehnica Timișoara (UPT)**.
+- 💻 **Computer Engineering** undergraduate at **UPT**, focusing on **Full-Stack Web**, **Applied AI**, and **Systems Programming**.
 - 🚀 Building **UrbanMind AI** (FastAPI, Next.js, PostGIS, PyTorch) and **RO Campus** (`rocampus.com`).
-- 💻 Interested in **Full-Stack Web Development**, **Applied AI / Computer Vision**, and **Systems Programming**.
 - 🛠️ Recently built **Zero-Touch Reader** (webcam head-tracking Chrome extension) and **Doli** (focus & productivity app).
 
 ## Stats 📊
