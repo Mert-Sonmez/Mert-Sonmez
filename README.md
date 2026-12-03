@@ -6,20 +6,6 @@
 
 - 🎓 **Computer and Information Technology** student at **Universitatea Politehnica Timișoara (UPT)**.
 
-## Stats 📊
-
-<table align="center">
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=Mert-Sonmez&show_icons=true&bg_color=000000&title_color=9c4dff&icon_color=9c4dff&text_color=ffffff&border_color=30363d&ring_color=9c4dff" alt="Mert's GitHub Stats" width="100%" />
-      <br /><br />
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mert-Sonmez&background=000000&ring=9c4dff&fire=9c4dff&currStreakNum=ffffff&sideNums=9c4dff&currStreakLabel=9c4dff&sideLabels=9c4dff&dates=ffffff&border=30363d" alt="Mert's Streak Stats" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mert-Sonmez&layout=compact&langs_count=6&bg_color=000000&title_color=9c4dff&text_color=ffffff&border_color=30363d" alt="Most Used Languages" width="100%" />
-    </td>
-  </tr>
-</table>
 
 ## Technologies used 🧑‍💻
 
